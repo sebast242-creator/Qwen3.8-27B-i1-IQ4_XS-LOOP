@@ -17,7 +17,7 @@
 3. In **Settings → Connection → Qwen Loop**, select the server folder and check the paths for **Model** and **Loop adapter**. Click **Start Qwen Loop** and wait for **Ready**, then use **Save & Apply**.
 4. To change the context or passes after the server starts, click **Stop** and start it again with the new settings. The console displays the server's status and throughput.
 
-| Tested profile | Value |
+| Tested profile | Value | average +30 tok/s
 | --- | --- |
 | GPU | NVIDIA RTX 5070 Ti, 16 GB VRAM |
 | Context | 80K (81,920 tokens) |
