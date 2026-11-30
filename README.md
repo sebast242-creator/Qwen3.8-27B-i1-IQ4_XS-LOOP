@@ -17,13 +17,14 @@
 3. In **Settings → Connection → Qwen Loop**, select the server folder and check the paths for **Model** and **Loop adapter**. Click **Start Qwen Loop** and wait for **Ready**, then use **Save & Apply**.
 4. To change the context or passes after the server starts, click **Stop** and start it again with the new settings. The console displays the server's status and throughput.
 
-| Tested profile | Value | average +30 tok/s
+| Tested profile | Value |
 | --- | --- |
 | GPU | NVIDIA RTX 5070 Ti, 16 GB VRAM |
 | Context | 80K (81,920 tokens) |
 | Maximum response budget | 14K (14,336 tokens) |
 | Loop passes | 3 |
 | Reasoning | XHigh |
+| Observed average generation speed | 30+ tok/s |
 
 The 80K profile leaves limited VRAM for other GPU workloads. Stop other local engines before starting it on a 16 GB card. The 14K response budget includes reasoning.
 
