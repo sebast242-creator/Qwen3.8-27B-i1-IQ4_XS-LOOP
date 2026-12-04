@@ -8,7 +8,7 @@
 
 ## Install with the Windows kit
 
-1. In the ShaetherLm release assets, download **ShaetherLm_Qwen_Loop_Kit_v1.1.zip** and its SHA-256 file. [ShaetherLm v1.3 release assets](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.3#assets)
+1. In the ShaetherLm release assets, download **ShaetherLm_Qwen_Loop_Kit_v1.1.zip** and its SHA-256 file. [Download the Windows kit](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Qwen_Loop_Kit_v1.1.zip) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Qwen_Loop_Kit_v1.1.zip.sha256) · [All release assets](https://github.com/sebast242-creator/ShaetherLm/releases/latest#assets)
 2. Extract the ZIP and run **INSTALL.cmd**. Choose a writable folder on your SSD with about **18 GB free**. The kit downloads NInfer, the model and the separate adapter, then checks their SHA-256 hashes.
 3. In **Settings → Connection → Qwen Loop**, choose the installed server folder. Click **Start Qwen Loop**, wait for **Ready**, then click **Save & Apply**.
 
@@ -48,7 +48,7 @@ If you use `Start Qwen Loop.bat`, place it next to `ninfer-serve.exe` and keep b
 
 ## Installation en français
 
-Décompressez le **kit Windows v1.1**, lancez **INSTALL.cmd** et choisissez un dossier sur votre SSD. Le kit télécharge le moteur, le modèle et l’adaptateur. Pour une installation manuelle, décompressez NInfer et placez les deux fichiers `.ninfer` dans le sous-dossier `models`. [Kit Windows dans les Assets](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.3#assets)
+Décompressez le **kit Windows v1.1**, lancez **INSTALL.cmd** et choisissez un dossier sur votre SSD. Le kit télécharge le moteur, le modèle et l’adaptateur. Pour une installation manuelle, décompressez NInfer et placez les deux fichiers `.ninfer` dans le sous-dossier `models`. [Télécharger le kit Windows](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Qwen_Loop_Kit_v1.1.zip) · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4/ShaetherLm_Qwen_Loop_Kit_v1.1.zip.sha256) · [Tous les fichiers de la dernière version](https://github.com/sebast242-creator/ShaetherLm/releases/latest#assets)
 
 Dans **Settings → Connection → Qwen Loop**, sélectionnez le dossier du serveur. Cliquez sur **Start Qwen Loop**, attendez **Ready**, puis cliquez sur **Save & Apply**. Pour modifier le contexte ou le nombre de passes, arrêtez le serveur avec **Stop**, changez les valeurs, puis relancez-le. Le profil de référence est **80K · 14K · 3 passes · XHigh**.
 
@@ -59,3 +59,4 @@ Dans **Settings → Connection → Qwen Loop**, sélectionnez le dossier du serv
 - **jrell** produced the hybrid GGUF quantization used here. The GGUF header carries `general.license = apache-2.0`. The source model card leaves the license field blank. **Sébast242 / ShaetherLm** converted the GGUF to NInfer format. [Source GGUF](https://huggingface.co/jrell/Qwen3.8-27B-i1-IQ4_XS-GGUF-Smaller) · [Qwen license included with the conversion](https://huggingface.co/sebast242/Qwen3.8-27B-i1-IQ4_XS-LOOP/blob/main/LICENSE-Qwen-Apache-2.0.txt)
 - **Jason Titus** published the Looped Qwen adapter under **MIT**. **WaveCut** converted the adapter to NInfer format. [Original adapter](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B) · [NInfer adapter documentation](https://github.com/iamwavecut/ninfer-all/blob/a7de00e2e42ee7bb1fb044f612679182cbb625d2/docs/looped-qwen.md)
 - **NInfer** is published under **Apache 2.0**. Its Windows archive carries notices for the bundled dependencies. [NInfer license](https://github.com/iamwavecut/ninfer-all/blob/a7de00e2e42ee7bb1fb044f612679182cbb625d2/LICENSE)
+
